@@ -7,6 +7,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{26D994EB-A4E
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Consulcon.Domain", "src\Consulcon.Domain\Consulcon.Domain.csproj", "{9FF91135-352C-4B83-8A58-EE05A174651F}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Consulcon.Infrastructure", "src\Consulcon.Infrastructure\Consulcon.Infrastructure.csproj", "{D19E5C38-975E-4D52-8A19-9EF8F5DCACEA}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -20,8 +22,13 @@ Global
 		{9FF91135-352C-4B83-8A58-EE05A174651F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{9FF91135-352C-4B83-8A58-EE05A174651F}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{9FF91135-352C-4B83-8A58-EE05A174651F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D19E5C38-975E-4D52-8A19-9EF8F5DCACEA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D19E5C38-975E-4D52-8A19-9EF8F5DCACEA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D19E5C38-975E-4D52-8A19-9EF8F5DCACEA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D19E5C38-975E-4D52-8A19-9EF8F5DCACEA}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{9FF91135-352C-4B83-8A58-EE05A174651F} = {26D994EB-A4E6-4456-B6BC-8DE56C129AC4}
+		{D19E5C38-975E-4D52-8A19-9EF8F5DCACEA} = {26D994EB-A4E6-4456-B6BC-8DE56C129AC4}
 	EndGlobalSection
 EndGlobal

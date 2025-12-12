@@ -1,24 +1,28 @@
-# Consulcon - Backend Core
+# Consulcon - Backend Core & Infrastructure
 
-Este repositorio contiene la definición del Modelo de Dominio para el sistema Consulcon, implementado bajo principios de Clean Architecture y DDD (Domain-Driven Design).
+Este repositorio contiene la implementación del **Modelo de Dominio** (DDD) y la **Infraestructura de Datos** (MySQL/Docker) para el sistema Consulcon.
 
-## Contenido del Repositorio
+## Estructura del Proyecto
 
-- **src/**: Código fuente C# (.NET 8).
-  - `User`, `Tenant`, `Role`, `AuditLog`.
-- **doc/**: Documentación técnica y diagramas.
-  - `EspecificacionTecnica.md`: Reglas de negocio y decisiones de diseño.
-  - `DiagramaClases.md`: Representación UML de las entidades.
+* **src/Consulcon.Domain**: Definición de Entidades Puras (User, Tenant, Role) y Reglas de Negocio.
+* **src/Consulcon.Infrastructure**: Implementación de Entity Framework Core, configuraciones Fluent API y Docker.
+* **docker/**: Orquestación de contenedores.
+* **doc/**: Documentación técnica detallada y Diagramas ERD/Clases.
 
 ## Requisitos Previos
 
-- .NET SDK 8.0 o superior.
+* Docker Desktop (con integración WSL 2 activa).
+* .NET SDK 8.0.
+* Herramienta de EF Core (Instalar una vez):
+    ```bash
+    dotnet tool install --global dotnet-ef --version 8.0.0
+    ```
 
-## Cómo ejecutar (Windows/Linux/Mac)
+## Guía de Ejecución Rápida
 
-El proyecto es multiplataforma. Para verificar la compilación:
+### 1. Levantar la Base de Datos (DevOps)
+El entorno levanta una instancia de MySQL 8.0 configurada en UTF-8.
 
-1. Clonar el repositorio.
-2. Navegar al directorio del dominio:
-   ```bash
-   cd src/Consulcon.Domain
+```bash
+cd docker
+docker compose up -d
